@@ -1,0 +1,18 @@
+{
+  "exam": "Term 1 unit test (sample data)",
+  "max_score": 100,
+  "students": [
+    {"id": 1,  "name": "Aarav",   "scores": {"Math": 88, "Science": 92, "English": 79}},
+    {"id": 2,  "name": "Diya",    "scores": {"Math": 95, "Science": 89, "English": 91}},
+    {"id": 3,  "name": "Kabir",   "scores": {"Math": 61, "Science": 58, "English": 70}},
+    {"id": 4,  "name": "Ananya",  "scores": {"Math": 74, "Science": 81, "English": 86}},
+    {"id": 5,  "name": "Vihaan",  "scores": {"Math": 52, "Science": 64, "English": 59}},
+    {"id": 6,  "name": "Ishita",  "scores": {"Math": 83, "Science": 77, "English": 88}},
+    {"id": 7,  "name": "Reyansh", "scores": {"Math": 69, "Science": 72, "English": 65}},
+    {"id": 8,  "name": "Meera",   "scores": {"Math": 91, "Science": 94, "English": 84}},
+    {"id": 9,  "name": "Arjun",   "scores": {"Math": 77, "Science": 70, "English": 68}},
+    {"id": 10, "name": "Saanvi",  "scores": {"Math": 66, "Science": 75, "English": 82}},
+    {"id": 11, "name": "Kian",    "scores": {"Math": 58, "Science": 49, "English": 63}},
+    {"id": 12, "name": "Tara",    "scores": {"Math": 80, "Science": 86, "English": 77}}
+  ]
+}

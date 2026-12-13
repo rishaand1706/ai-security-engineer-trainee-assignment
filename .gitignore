@@ -1,0 +1,5 @@
+output/
+__pycache__/
+.pytest_cache/
+report/*.html
+.DS_Store
